@@ -1,0 +1,347 @@
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  background-color: #000;
+}
+
+#root {
+  height: 100%;
+  /*   background-color: black; */
+}
+
+.crypto-grid-link {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  width: 30%;
+}
+.crypto-grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 40px 30px;
+  box-sizing: border-box;
+}
+
+.crypto-grid-container .crypto-grid-box {
+  background-color: rgb(1, 1, 39);
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  padding: 8px 16px;
+}
+.crypto-grid-container .crypto-grid-box:hover {
+  top: -10px;
+  position: relative;
+  transition: 0.3s;
+  box-shadow: 2px 2px 2px 2px rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 1000px) {
+  .crypto-grid-container .crypto-grid-link {
+    width: 48%;
+  }
+}
+@media (max-width: 620px) {
+  .crypto-grid-container .crypto-grid-link {
+    width: 100%;
+  }
+}
+.logo {
+  padding: 30px;
+  box-sizing: border-box;
+  margin: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo h1 {
+  font-size: 3rem;
+  text-transform: capitalize;
+  background-color: rgb(1, 1, 39);
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin: 0px;
+}
+.logo .filter-container {
+  width: 50%;
+}
+.logo .filter-container input {
+  width: 100%;
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+.logo .filter-container input:focus {
+  outline: none;
+}
+
+.logo label {
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  font-family: inherit;
+}
+.logo select {
+  background-color: rgb(1, 1, 39);
+  color: #fff;
+  padding: 5px;
+  cursor: pointer;
+  margin-left: 10px;
+  border-radius: 8px;
+}
+
+.logo select:focus {
+  outline: none;
+}
+
+@media (max-width: 1200px) {
+  .logo {
+    flex-wrap: wrap;
+  }
+  .logo h1 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .logo .filter-container {
+    width: 55%;
+  }
+
+  .logo .controls {
+    width: 35%;
+  }
+}
+
+@media (max-width: 620px) {
+  .logo {
+    flex-wrap: wrap;
+  }
+  .logo h1 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .logo .filter-container {
+    width: 100%;
+  }
+
+  .logo .controls {
+    width: 100%;
+    margin-top: 20px;
+  }
+}
+.crypto-image-title {
+  display: flex;
+  align-items: center;
+}
+.crypto-image-title img {
+  width: 30%;
+  margin-right: 10px;
+}
+.crypto-title-contianer {
+  width: 60%;
+}
+
+.crypto-symbol {
+  color: rgb(165, 165, 165);
+}
+.positive {
+  color: rgb(0, 92, 0);
+}
+.negative {
+  color: rgb(243, 5, 5);
+}
+
+.price-ul {
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
+}
+.price-ul li {
+  margin: 8px;
+  text-transform: capitalize;
+}
+
+.no-coins {
+  color: #fff;
+}
+
+.Sort-container {
+  width: 100%;
+  background-color: rgb(1, 1, 39);
+  display: flex;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  padding: 20px 30px;
+  align-items: center;
+}
+@media (max-width: 620px) {
+  .Sort-container {
+    justify-content: flex-start;
+  }
+}
+.Sort-container label {
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  font-family: inherit;
+}
+
+.Sort-container select {
+  background-color: rgb(1, 1, 39);
+  color: #fff;
+  padding: 5px;
+  cursor: pointer;
+  margin-left: 10px;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  border-radius: 8px;
+}
+
+.Sort-container select:focus {
+  outline: none;
+}
+
+/*about*/
+
+.about-container {
+  width: 50%;
+  background-color: rgb(1, 1, 39);
+  color: #fff;
+  margin: 50px auto;
+  border-radius: 8px;
+  padding: 30px 40px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.about-container h1 {
+  margin: 20px 0px;
+  font-size: 2.5rem;
+  text-transform: capitalize;
+  padding: 10px 0px;
+}
+.about-container h1::first-letter {
+  font-size: 100px;
+}
+.about-container p {
+  line-height: 2rem;
+}
+
+@media (max-width: 620px) {
+  .about-container h1 {
+    font-size: 1.5rem;
+  }
+  .about-container h1::first-letter {
+    font-size: 50px;
+  }
+  .about-container p {
+    line-height: 1.2rem;
+  }
+}
+
+/* header*/
+
+header {
+  width: 100%;
+}
+
+header ul {
+  padding: 0px;
+  margin: 0px;
+  list-style: none;
+  display: flex;
+  box-sizing: border-box;
+  padding: 15px 30px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+header li {
+  padding: 10px;
+
+  margin-right: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+header a {
+  text-decoration: none;
+  color: #fff;
+  text-transform: capitalize;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+header li:hover {
+  background-color: rgb(1, 1, 39);
+  box-shadow: 2px 2px 2px 2px rgba(255, 255, 255, 0.5);
+  transition: 0.3s;
+}
+
+/* font found*/
+.not-found-container {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.not-found-box {
+  background-color: rgb(1, 1, 39);
+  color: #fff;
+  padding: 80px 20px;
+  box-sizing: border-box;
+  width: fit-content;
+  border-radius: 8px;
+}
+
+.not-found-container h1 {
+  font-size: 4rem;
+  margin: 0px;
+  margin-bottom: 20px;
+}
+
+.not-found-container p {
+  margin-bottom: 30px;
+}
+.not-found-box a {
+  text-decoration: none;
+}
+
+/*cap details*/
+.coin-details-container {
+  width: 50%;
+  padding: 80px 20px;
+  color: #fff;
+  background-color: rgb(1, 1, 39);
+  margin: 0px auto;
+  border-radius: 8px;
+  text-align: center;
+}
+.coin-details-container a {
+  text-decoration: none;
+}
+.coin-details-container .image {
+  width: 200px;
+  margin: 20px auto;
+}
+.coin-details-container img {
+  width: 100%;
+}
+
+.coin-details-container p {
+  line-height: 1.4rem;
+}
+
+.coin-details-container h3 {
+  font-size: 2rem;
+}
